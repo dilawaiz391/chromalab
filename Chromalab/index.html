@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChromaLab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Logo and Navigation Bar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#overview" class="brand">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="4" width="14" height="14" rx="4" fill="#0F172A" />
+            <rect x="7" y="9" width="14" height="14" rx="4" fill="#059669" />
+            <rect
+              x="12"
+              y="6"
+              width="14"
+              height="14"
+              rx="4"
+              fill="#0284C7"
+              stroke="#F8FAFC"
+              stroke-width="1.75"
+            />
+          </svg>
+          <span class="brand-name">ChromaLab</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="#overview">Overview</a>
+          <a href="#color-preview">Color Preview</a>
+          <a href="#image-toggle">Show &amp; Hide Image</a>
+          <a href="#reset-styles">Reset</a>
+        </nav>
+
+        <button type="button" id="get-started-btn" class="btn-primary">Get Started</button>
+      </div>
+    </header>
+
+    <!-- Hero Section with Background Image -->
+    <section id="overview" class="hero">
+      <img
+        src="hero-bg.jpg"
+        alt="Modern architectural gallery interior"
+        class="hero-bg"
+      />
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="hero-kicker">ChromaLab · Interactive Web Studio</p>
+        <h1>Color, type, and layout that respond at a click</h1>
+        <p class="hero-subtitle">
+          Explore live color and typography changes, toggle image visibility, and restore original
+          styles cleanly from one workspace.
+        </p>
+        <div class="hero-actions">
+          <a href="#color-preview" class="btn-primary">Interactive Color Preview</a>
+          <a href="#image-toggle" class="btn-glass">Show and Hide Image</a>
+        </div>
+      </div>
+    </section>
+
+    <main class="container">
+      <!-- Block 1: Interactive Color Preview -->
+      <section id="color-preview" class="block">
+        <div class="card">
+          <h2>Interactive Color Preview</h2>
+
+          <div class="color-buttons">
+            <button type="button" id="btn-ocean" class="color-btn">
+              <span class="swatch" style="background-color: #0284C7"></span>
+              Ocean Blue
+            </button>
+            <button type="button" id="btn-forest" class="color-btn">
+              <span class="swatch" style="background-color: #059669"></span>
+              Forest Green
+            </button>
+            <button type="button" id="btn-amber" class="color-btn">
+              <span class="swatch" style="background-color: #D97706"></span>
+              Warm Amber
+            </button>
+            <button type="button" id="btn-midnight" class="color-btn">
+              <span class="swatch" style="background-color: #0F172A"></span>
+              Midnight Slate
+            </button>
+          </div>
+
+          <p id="preview-paragraph" class="preview-paragraph">
+            Press any of the color buttons above to immediately update this paragraph's background
+            color, text color, and font size using live DOM style manipulation.
+          </p>
+
+          <p id="style-status" class="style-status">
+            Background: #FFFFFF · Text Color: #0F172A · Font Size: 18px
+          </p>
+        </div>
+      </section>
+
+      <!-- Block 2: Show and Hide Image -->
+      <section id="image-toggle" class="block section-border">
+        <div class="card image-layout">
+          <div class="image-controls">
+            <h2>Show and Hide Image</h2>
+            <p class="section-desc">
+              Use the button below to show or hide the architectural preview image.
+            </p>
+            <button type="button" id="toggle-image-btn" class="btn-dark">Hide Image</button>
+          </div>
+
+          <div class="small-image-frame">
+            <img
+              id="showcase-image"
+              src="dom_interactive_pavilion_1794862863815.jpg"
+              alt="Sunlit modern architectural pavilion"
+            />
+            <div id="hidden-placeholder" class="hidden-placeholder" style="display: none">
+              Image Hidden
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Block 3: Reset -->
+      <section id="reset-styles" class="block section-border">
+        <div class="card reset-layout">
+          <h2>Reset</h2>
+          <button type="button" id="reset-btn" class="btn-primary reset-btn">
+            Reset Original Styles
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>ChromaLab · Interactive Color &amp; DOM Studio</span>
+        <div class="footer-links">
+          <a href="#overview">Overview</a>
+          <a href="#color-preview">Interactive Color Preview</a>
+          <a href="#image-toggle">Show and Hide Image</a>
+          <a href="#reset-styles">Reset</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
